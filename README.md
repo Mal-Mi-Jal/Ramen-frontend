@@ -2,7 +2,7 @@
 
 **"먹어본 사람만 리뷰할 수 있다"** — GPS와 체류 시간으로 방문을 인증해야 리뷰를 쓸 수 있는 라멘 맛집 리뷰 서비스입니다.
 
-이 저장소는 **프론트엔드**입니다. 백엔드(Kotlin · Spring Boot)는 비공개 저장소로 관리하며, 아래에 구조와 구현 내용을 함께 정리했습니다.
+이 저장소는 **프론트엔드**입니다. 백엔드(Kotlin · Spring Boot)는 [Mal-Mi-Jal/Ramen](https://github.com/Mal-Mi-Jal/Ramen) 저장소에 있고, 아래에 서비스 전체 구조와 구현 내용을 함께 정리했습니다.
 
 > ⚠️ **현재 상태**: 백엔드 서버(Railway)의 이용 기간이 끝나서 [배포 사이트](https://ramen-frontend.vercel.app)의 로그인·조회 기능은 동작하지 않습니다. 화면 구성만 확인할 수 있습니다.
 
@@ -36,7 +36,7 @@
 | 구분 | 기술 |
 |---|---|
 | **Frontend** | JavaScript (Vanilla), HTML/CSS, Kakao Maps JavaScript SDK |
-| **Backend** (비공개) | Kotlin, Spring Boot 4, Spring Data JPA, Spring Security, JWT, WebClient |
+| **Backend** ([저장소](https://github.com/Mal-Mi-Jal/Ramen)) | Kotlin, Spring Boot 4, Spring Data JPA, Spring Security, JWT, WebClient |
 | **Database · Storage** | PostgreSQL, Supabase Storage (리뷰 사진) |
 | **외부 API** | Kakao Local API (장소 검색) |
 | **배포** | Vercel (프론트엔드), Docker + Railway (백엔드) |
